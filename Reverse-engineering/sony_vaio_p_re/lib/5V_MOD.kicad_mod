@@ -1,0 +1,289 @@
+(footprint "5V_MOD"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a512a069-b3a5-45ba-ad58-7ce566b7dc1e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "5V_MOD"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b265bac5-4c99-4764-a8e7-308962db2d11")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f0701a9-d00b-4dd0-b470-c6cc939cc9c9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2e113e8-31d5-47d6-8d43-8247afde81e1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45238908-411b-4ef2-8610-dcd0b52a0449")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -8.93 -3.05)
+		(end -4.01 4.92)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "9c7f2d6c-d73d-4a3a-bb57-17cdb45a9aa9")
+	)
+	(fp_line
+		(start -6.85 -7.23)
+		(end -8.93 -3.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "00680bdc-3003-4e5e-b50c-77517e0ebec7")
+	)
+	(fp_line
+		(start -4.01 4.92)
+		(end 0.85 8.79)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "9b9dd962-1d27-40bc-ad6d-62a7ac951a50")
+	)
+	(fp_line
+		(start -2.83 -7.62)
+		(end -6.85 -7.23)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "3e581df6-640b-4841-9bde-8a2e3de6a486")
+	)
+	(fp_line
+		(start -1.16 -5.89)
+		(end -2.83 -7.62)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "0106a44b-440c-467f-9dd5-90e02f2822a7")
+	)
+	(fp_line
+		(start 0.85 8.79)
+		(end 5.26 7.54)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "3ff6d9c9-47f3-45f5-a1cb-8092bf011039")
+	)
+	(fp_line
+		(start 2.67 -5.45)
+		(end -1.16 -5.89)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "f332aca2-fa9c-43fb-b6ac-5d3167cf309f")
+	)
+	(fp_line
+		(start 3.45 -7.25)
+		(end 2.67 -5.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "39f13265-9ff9-406a-94d9-2bde094b807d")
+	)
+	(fp_line
+		(start 4.08 2.84)
+		(end 6.26 -2.74)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "8980a66f-144f-4ff2-93fc-73fd530a4b48")
+	)
+	(fp_line
+		(start 5.26 7.54)
+		(end 4.08 2.84)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "c780e342-4554-4412-93c4-499e3bc48335")
+	)
+	(fp_line
+		(start 6.23 -7.17)
+		(end 3.45 -7.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "05fdb920-aea5-48fa-a2c3-7760e67f8038")
+	)
+	(fp_line
+		(start 6.26 -2.74)
+		(end 6.23 -7.17)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Eco2.User")
+		(uuid "1b35367d-7dd4-4395-82f8-55a6f7bcf9fd")
+	)
+	(fp_circle
+		(center -6.04 -2.78)
+		(end -5.6 -3.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "b718ed86-445d-4cfd-98c8-18484a083f13")
+	)
+	(fp_circle
+		(center -4.48 -1.34)
+		(end -4.18 -1.73)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "13e47103-81fe-46e3-a27b-38fb903b161c")
+	)
+	(fp_circle
+		(center -4.18 -4.63)
+		(end -3.67 -4.41)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "1f7a5963-a583-43e2-af6d-90061c06565a")
+	)
+	(fp_circle
+		(center -2.67 -3.14)
+		(end -2.14 -3.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "62349703-ec2c-4d58-a51f-d25bb069e551")
+	)
+	(fp_circle
+		(center -1.8 -5.39)
+		(end -1.645 -4.955)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "65a6457e-f3f4-43fa-afe2-fa7d8586169f")
+	)
+	(fp_circle
+		(center -0.01 5.82)
+		(end 0.11 6.51)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "93f9d009-db42-4c30-8018-bf289df6a60c")
+	)
+	(fp_circle
+		(center 0.67 2.55)
+		(end 1.15 2.95)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "93d0558b-07fc-4b95-9c77-e08abb8ef0eb")
+	)
+	(fp_circle
+		(center 1.77 4.14)
+		(end 2.31 4.38)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "c7b5bb10-2bf3-4415-8942-f8dbd8f5c597")
+	)
+	(fp_circle
+		(center 2.76 2.65)
+		(end 3.17 3.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Eco2.User")
+		(uuid "15a4fc16-7517-48cb-93d9-2ae77fa4cab8")
+	)
+)
